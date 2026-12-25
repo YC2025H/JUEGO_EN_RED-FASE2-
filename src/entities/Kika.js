@@ -1,5 +1,5 @@
 export class Kika {
-
+// .
     constructor(scene, id, x, y) {
         this.id = id;
         this.scene = scene;
